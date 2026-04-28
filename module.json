@@ -1,0 +1,36 @@
+{
+  "id": "gurps-ammo-tracker",
+  "title": "GURPS Ammo Tracker",
+  "description": "Автоматический учёт боеприпасов для GURPS 4e Game Aid. Добавляет кнопку списания патронов к иерархии Оружие → Магазин → Патроны.",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "12",
+    "verified": "13",
+    "maximum": "13"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "gurps",
+        "type": "system",
+        "compatibility": {
+          "minimum": "0.17.0"
+        }
+      }
+    ]
+  },
+  "esmodules": [
+    "main.js"
+  ],
+  "styles": [],
+  "languages": [],
+  "authors": [
+    {
+      "name": "Ogorodnik"
+    }
+  ],
+  "url": "",
+  "readme": "",
+  "bugs": "",
+  "flags": {}
+}
